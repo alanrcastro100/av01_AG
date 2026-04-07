@@ -1,0 +1,1 @@
+Implementação de AGs **Simulated Binary Crossover (SBX)** e **Differential Evolution (DE)** na otimização de **Aluffi-Pentini's Problem (AP)** e **Camel Back Three Hump (CB3)**
